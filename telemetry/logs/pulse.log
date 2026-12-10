@@ -1,4 +1,3 @@
-[2026-11-30T21:24:21Z] [packet-sniffer] status=optimal latency=28ms trace=af0cc65381e1
 [2026-11-30T21:24:24Z] [firewall-sync] status=healthy latency=30ms trace=0787db780d19
 [2026-11-30T21:24:26Z] [latency-check] status=healthy latency=38ms trace=b6164afb7397
 [2026-12-01T16:00:08Z] [latency-check] status=healthy latency=25ms trace=c7af16bbdb11
@@ -98,3 +97,4 @@
 [2026-12-09T11:14:17Z] [node-health] status=synced latency=8ms trace=31db0d9a3755
 [2026-12-10T02:57:25Z] [sec-audit] status=verified latency=37ms trace=294e9f85ddb4
 [2026-12-10T02:57:30Z] [net-probe] status=healthy latency=44ms trace=38ecc9cfbe29
+[2026-12-10T02:57:33Z] [packet-sniffer] status=optimal latency=14ms trace=1a6831391512
