@@ -1,10 +1,10 @@
 {
   "node": "endpoint-pulse-01",
-  "module": "auth-guard",
-  "status": "verified",
-  "latency_ms": 26,
-  "cpu_load_pct": 26,
-  "mem_usage_pct": 53,
-  "trace_id": "91ead7508563",
-  "last_sync": "2026-12-11T10:12:56Z"
+  "module": "node-health",
+  "status": "synced",
+  "latency_ms": 44,
+  "cpu_load_pct": 49,
+  "mem_usage_pct": 59,
+  "trace_id": "90dc77911e4d",
+  "last_sync": "2026-12-11T10:13:00Z"
 }
