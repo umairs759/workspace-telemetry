@@ -1,10 +1,10 @@
 {
   "node": "endpoint-pulse-01",
-  "module": "sec-audit",
-  "status": "healthy",
-  "latency_ms": 15,
-  "cpu_load_pct": 13,
-  "mem_usage_pct": 49,
-  "trace_id": "a77a3e919fdf",
-  "last_sync": "2026-12-14T06:25:16Z"
+  "module": "net-probe",
+  "status": "optimal",
+  "latency_ms": 17,
+  "cpu_load_pct": 33,
+  "mem_usage_pct": 59,
+  "trace_id": "860549afe2fb",
+  "last_sync": "2026-12-14T06:25:21Z"
 }
