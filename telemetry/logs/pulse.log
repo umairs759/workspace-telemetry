@@ -1,4 +1,3 @@
-[2026-12-07T21:50:33Z] [net-probe] status=healthy latency=24ms trace=6cd48392ae4c
 [2026-12-07T21:50:36Z] [firewall-sync] status=synced latency=42ms trace=90fbaab1342b
 [2026-12-07T21:50:39Z] [net-probe] status=verified latency=40ms trace=aa16c9c5df9f
 [2026-12-07T21:50:42Z] [sec-audit] status=active latency=12ms trace=f0b25cd824ba
@@ -98,3 +97,4 @@
 [2026-12-17T05:46:58Z] [auth-guard] status=healthy latency=19ms trace=912adc387412
 [2026-12-17T05:47:01Z] [auth-guard] status=optimal latency=18ms trace=9db5a553ed99
 [2026-12-17T05:47:05Z] [net-probe] status=synced latency=38ms trace=46e8948cecb6
+[2026-12-17T05:47:09Z] [packet-sniffer] status=active latency=9ms trace=fa79c8b31330
