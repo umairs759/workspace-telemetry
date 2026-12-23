@@ -1,10 +1,10 @@
 {
   "node": "endpoint-pulse-01",
-  "module": "net-probe",
-  "status": "synced",
-  "latency_ms": 20,
-  "cpu_load_pct": 30,
-  "mem_usage_pct": 60,
-  "trace_id": "7ef5f635ef70",
-  "last_sync": "2026-12-22T19:16:58Z"
+  "module": "packet-sniffer",
+  "status": "verified",
+  "latency_ms": 16,
+  "cpu_load_pct": 56,
+  "mem_usage_pct": 45,
+  "trace_id": "0c9315637637",
+  "last_sync": "2026-12-23T00:27:16Z"
 }
