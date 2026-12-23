@@ -1,10 +1,10 @@
 {
   "node": "endpoint-pulse-01",
-  "module": "net-probe",
+  "module": "auth-guard",
   "status": "healthy",
-  "latency_ms": 20,
-  "cpu_load_pct": 26,
-  "mem_usage_pct": 66,
-  "trace_id": "b07c746d697c",
-  "last_sync": "2026-12-23T18:58:13Z"
+  "latency_ms": 33,
+  "cpu_load_pct": 17,
+  "mem_usage_pct": 58,
+  "trace_id": "664b8d91d303",
+  "last_sync": "2026-12-23T18:58:18Z"
 }
