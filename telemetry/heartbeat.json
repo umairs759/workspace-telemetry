@@ -1,10 +1,10 @@
 {
   "node": "endpoint-pulse-01",
-  "module": "auth-guard",
+  "module": "packet-sniffer",
   "status": "optimal",
-  "latency_ms": 32,
-  "cpu_load_pct": 40,
-  "mem_usage_pct": 57,
-  "trace_id": "8271063f577c",
-  "last_sync": "2026-12-24T11:26:19Z"
+  "latency_ms": 17,
+  "cpu_load_pct": 51,
+  "mem_usage_pct": 32,
+  "trace_id": "e5c1b04295d2",
+  "last_sync": "2026-12-24T11:26:21Z"
 }
