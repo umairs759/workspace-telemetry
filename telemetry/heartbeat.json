@@ -2,9 +2,9 @@
   "node": "endpoint-pulse-01",
   "module": "latency-check",
   "status": "healthy",
-  "latency_ms": 23,
-  "cpu_load_pct": 14,
-  "mem_usage_pct": 40,
-  "trace_id": "ea997c01a6fd",
-  "last_sync": "2026-12-29T22:12:28Z"
+  "latency_ms": 14,
+  "cpu_load_pct": 35,
+  "mem_usage_pct": 42,
+  "trace_id": "cd21f9cc3ca7",
+  "last_sync": "2026-12-30T06:14:30Z"
 }
