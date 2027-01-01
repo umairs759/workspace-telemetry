@@ -2,9 +2,9 @@
   "node": "endpoint-pulse-01",
   "module": "auth-guard",
   "status": "verified",
-  "latency_ms": 28,
-  "cpu_load_pct": 29,
-  "mem_usage_pct": 41,
-  "trace_id": "cafe5518ac11",
-  "last_sync": "2027-01-01T12:45:12Z"
+  "latency_ms": 42,
+  "cpu_load_pct": 34,
+  "mem_usage_pct": 31,
+  "trace_id": "5f4cde012836",
+  "last_sync": "2027-01-01T12:45:17Z"
 }
